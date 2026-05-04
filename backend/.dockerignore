@@ -1,0 +1,24 @@
+# Runtime data — never copy into Docker image
+database.sqlite
+chroma_db/
+uploads/
+
+# Environment (secrets) — injected via env_file in docker-compose
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore

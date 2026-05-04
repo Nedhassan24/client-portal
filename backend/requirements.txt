@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+python-multipart
+sqlalchemy
+pydantic-settings
+openai
+anthropic
+chromadb
+sentence-transformers
+pypdf
+python-docx
+slowapi
+cryptography
